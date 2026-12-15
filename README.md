@@ -10,7 +10,7 @@ An Advanced Robotics coursework project at UPC. A UR3 manipulator opens a device
 
 ## Simulation and demonstration
 
-In a compatible Kautham installation, use the scene XML to inspect the robot and motion-planning queries. The TAMP configuration resolves the PDDL files, scene and control mapping relative to the scenario directory. The scene also requires the UR3 and Robotiq 85 model referenced in the XML. The [Kautham tutorials](https://sir.upc.edu/projects/kautham_tutorials/index.html) describe the simulator and TAMP tools.
+In a compatible Kautham installation, make the UR3 and Robotiq 85 model available at the robot-model path referenced by the scene XML. Place the supplied obstacle URDFs under `obstacles/battery_task/` in Kautham's model directory so its obstacle references resolve. Open the scene XML to inspect the robot and motion-planning queries. The TAMP configuration links the PDDL files, scene and control mapping relative to the scenario directory. The [Kautham tutorials](https://sir.upc.edu/projects/kautham_tutorials/index.html) describe the simulator and TAMP tools.
 
 The [recorded Kautham demonstration](Videos/Ejecucion_kautham.mp4) shows the simulated sequence. The repository provides this qualitative demonstration and a [saved task file](kautham_scenario/taskfile_battery.xml). It does not report planning-time benchmarks or repeated-trial success rates.
 
